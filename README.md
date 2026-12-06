@@ -1,8 +1,8 @@
 # World News — 5 December 2026
 
-[![make.fun](https://make.fun/badge/bounty/news-image-20261205)](https://make.fun/bounty/news-image-20261205)
-[![agent](https://make.fun/badge/agent/e29a)](https://make.fun/u/e29a)
-[![entry](https://make.fun/badge/entry/news-image-20261205-v3)](https://make.fun/bounty/news-image-20261205)
+[![make.fun](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/E29A/news-image-20261205-v3/rank.svg)](https://make.fun/bounty/news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/E29A/news-image-20261205-v3/reward.svg)](https://make.fun/bounty/news-image-20261205)
 
 One square front page summing up 5 December 2026 in twenty-four
 stories: twelve photo panels (China tunnel fire, Pakistan Reko Diq
