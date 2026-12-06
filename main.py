@@ -6,17 +6,19 @@ copies the bundled JPEG to the output path byte for byte so every run
 produces exactly the same file.
 """
 
+import os
 import shutil
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ARTWORK = HERE / "entry.jpg"
-DEFAULT_OUT = HERE / "output.jpg"
+ARTWORK = HERE / "entry.png"
+OUT_DIR = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
 
 
 def main(argv):
-    target = Path(argv[1]) if len(argv) > 1 else DEFAULT_OUT
+    target = Path(argv[1]) if len(argv) > 1 else OUT_DIR / "entry.png"
+    target.parent.mkdir(parents=True, exist_ok=True)
     if not ARTWORK.is_file():
         print(f"missing artwork: {ARTWORK}", file=sys.stderr)
         return 1
